@@ -182,7 +182,7 @@ const Contact = () => {
         {/* Enhanced Action Buttons */}
         <div className="flex flex-col sm:flex-row justify-center gap-4 mt-10">
           <a
-            href="mailto:aadarshshrivastav01@gmail.com"
+            href="mailto:mohitbanna085@gmail.com"
             className="relative px-8 py-4 rounded-xl bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-2xl hover:scale-110 transition-all duration-500 text-center group overflow-hidden"
           >
             {/* Animated background */}
